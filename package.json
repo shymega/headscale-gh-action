@@ -29,9 +29,9 @@
     "@actions/core": "^3.0.1"
   },
   "devDependencies": {
-    "@vercel/ncc": "^0.45.0",
+    "@vercel/ncc": "^0.45.1",
     "jest": "^30.5.2",
-    "nock": "^15.0.6",
+    "nock": "^15.0.7",
     "semistandard": "^17.0.0"
   },
   "semistandard": {
